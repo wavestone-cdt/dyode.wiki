@@ -23,16 +23,18 @@ modules:
      coils:
       - 0-1
 ```
-You'll need to add a section for each of the PLC (or let's say Modbus server) that you want to query.
-The *port* value is not used in DYODE v2, it is only used on DYODE v1 for multiplexing communications.
-The *ip* is obviously the IP address of the public
-The *port_out* defines on which port the output counter will instanciate the Modbus server. If you request several devices, make sure that this value is unique for each one.
-Then, simply define which values you want to query. Try to keep it as low as possible to prevent overloading the DYODE.
+* You'll need to add a section for each of the PLC (or let's say Modbus server) that you want to query.
+* The *port* value is not used in DYODE v2, it is only used on DYODE v1 for multiplexing communications.
+* The *ip* is obviously the IP address of the public
+* The *port_out* defines on which port the output counter will instanciate the Modbus server. If you request several devices, make sure that this value is unique for each one.
+* Then, simply define which values you want to query. Try to keep it as low as possible to prevent overloading the DYODE.
 
 *I also noticed that some ICS software (Schneider IGSS for example) will query a lot of Modbus values, even if they're not used in the application. Take a look at `dyode_out.py` and make sure that you'll instantiate enough values for coils and registers.* 
 
 # Screenshot
 TO DO
+This feature only works with DYODE v1 (full)
 
 # File transfer
 TO DO
+This feature only works with DYODE v1 (full)
