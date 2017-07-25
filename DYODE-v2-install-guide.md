@@ -31,7 +31,7 @@ The following components are needed:
 ## Instructions
 * Solder components on the PCB
 * Solder connectors to the Raspberry Pis
-* Use the Dupont cables to wire the Raspberry Pis to the PCB. take a look at the [Raspberry Pi pinout] (http://pinout.xyz) if necessary.
+* Use the Dupont cables to wire the Raspberry Pis to the PCB. take a look at the [Raspberry Pi pinout](http://pinout.xyz) if necessary.
 ![DYODE wiring](https://github.com/wavestone-cdt/dyode/blob/master/DYODE%20v2%20(light)/dyode_diagram.png)
     * For the input Raspi:
         * 3.3V -> 3
@@ -53,13 +53,13 @@ You should define a static IP address for each Raspi.
 
 ## Dependencies
 The following packets needs to be installed on both Raspberry Pis:
-*
-*
-*
+* 
+* 
+* 
 
 ## Installation
 Once all packets are installed, just clone the DYODE git repository and copy the `in` and `out` folders on the corresponding Raspberry Pis.
 
 Then, ensure the `dyode_in.py` and `dyode_out.py` scripts are launched at startup. Note that in order to run on port 502, `dyode_out.py` needs to be launched with sudo / root privileges.
 
-Then, head to the [Configuration]() page of the wiki to learn how to configure the DYODE.
+Then, head to the [Configuration](configuration) page of the wiki to learn how to configure the DYODE.
