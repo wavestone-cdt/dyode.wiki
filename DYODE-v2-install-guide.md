@@ -58,8 +58,8 @@ The following packets needs to be installed on both Raspberry Pis:
 * 
 
 ### Other setups
-*Set up a fixed IP address
-*Change the serial line speed
+* Set up a fixed IP address
+* Change the serial line speed
 
 ## Installation
 Once all packets are installed, just clone the DYODE git repository and copy the `in` and `out` folders on the corresponding Raspberry Pis.
