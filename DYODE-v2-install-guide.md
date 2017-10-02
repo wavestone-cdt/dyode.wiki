@@ -51,11 +51,15 @@ Use an OS you're confortable with. The PoC was created using Raspbian, and the f
 
 You should define a static IP address for each Raspi.
 
-## Dependencies
+### Dependencies
 The following packets needs to be installed on both Raspberry Pis:
 * 
 * 
 * 
+
+### Other setups
+*Set up a fixed IP address
+*Change the serial line speed
 
 ## Installation
 Once all packets are installed, just clone the DYODE git repository and copy the `in` and `out` folders on the corresponding Raspberry Pis.
