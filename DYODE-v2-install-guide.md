@@ -56,11 +56,13 @@ and then disable the serial shell and activate the hardware serial (P6).
 The following packets needs to be installed on both Raspberry Pis:
 * ``sudo apt-get install python-yaml``
 * ``sudo apt-get install python-pymodbus``
-* 
 
 ## Installation
 Once all packets are installed, just clone the DYODE git repository and copy the `in` and `out` folders on the corresponding Raspberry Pis.
 
-Then, ensure the `dyode_in.py` and `dyode_out.py` scripts are launched at startup. Note that in order to run on port 502, `dyode_out.py` needs to be launched with sudo / root privileges.
+Then, ensure the `dyode_in.py` and `dyode_out.py` scripts are launched at startup. Note that in order to run on port 502, `dyode_out.py` needs to be launched with sudo / root privileges. To do this, add:
+* ``cd /home/pi/[dyode folder] && python dyode_in.py`` to ``/etc/rc.local`` on the INPUT Raspberry
+* ``cd /home/pi/[dyode folder] && sudo python dyode_out.py`` to ``/etc/rc.local`` on the OUTPUT Raspberry
+
 
 Then, head to the [Configuration](configuration) page of the wiki to learn how to configure the DYODE.
