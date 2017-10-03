@@ -54,8 +54,8 @@ and then disable the serial shell and activate the hardware serial (P6).
 
 ### Dependencies
 The following packets needs to be installed on both Raspberry Pis:
-* 
-* 
+* ``sudo apt-get install python-yaml``
+* ``sudo apt-get install python-pymodbus``
 * 
 
 ## Installation
